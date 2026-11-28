@@ -1,0 +1,21 @@
+{
+  "name": "zhang-luosha-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "node server/dev.mjs",
+    "start": "node server/index.mjs",
+    "comments": "node server/moderate.mjs",
+    "test": "node --test test/*.test.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node --check src/main.js && node --check src/about.js && node --check src/guestbook.js && node --check src/project.js && node --check server/app.mjs && node verify-assets.mjs"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}

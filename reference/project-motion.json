@@ -1,0 +1,32 @@
+{
+  "584:2211": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"nodes\":[{\"nodeId\":\"667:2478\",\"fallbackNodeId\":\"667:2468\",\"nodeName\":\"Project / 唱片作品封面\",\"nodeType\":\"INSTANCE\",\"codeSnippets\":{\"css\":\"@property --rotate-transform { syntax: '<angle>'; initial-value: 0rad; inherits: false; } transform: var(--motion-layout-transform, translate(0px)) rotate(var(--rotate-transform, 0rad)); transform-origin: 50% 50%; animation: kf_667_2478_rotate_0 40s linear; animation-iteration-count: infinite; @keyframes kf_667_2478_rotate_0 { 0% { --rotate-transform: 0rad; } 100% { --rotate-transform: 6.283185rad; } }\"}}]}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "584:2267": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"nodes\":[{\"nodeId\":\"667:2483\",\"fallbackNodeId\":\"667:2468\",\"nodeName\":\"Project / 唱片作品封面\",\"nodeType\":\"INSTANCE\",\"codeSnippets\":{\"css\":\"@property --rotate-transform { syntax: '<angle>'; initial-value: 0rad; inherits: false; } transform: var(--motion-layout-transform, translate(0px)) rotate(var(--rotate-transform, 0rad)); transform-origin: 50% 50%; animation: kf_667_2483_rotate_0 40s linear; animation-iteration-count: infinite; @keyframes kf_667_2483_rotate_0 { 0% { --rotate-transform: 0rad; } 100% { --rotate-transform: 6.283185rad; } }\"}}]}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  },
+  "584:2325": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"nodes\":[{\"nodeId\":\"667:2488\",\"fallbackNodeId\":\"667:2468\",\"nodeName\":\"Project / 唱片作品封面\",\"nodeType\":\"INSTANCE\",\"codeSnippets\":{\"css\":\"@property --rotate-transform { syntax: '<angle>'; initial-value: 0rad; inherits: false; } transform: var(--motion-layout-transform, translate(0px)) rotate(var(--rotate-transform, 0rad)); transform-origin: 50% 50%; animation: kf_667_2488_rotate_0 40s linear; animation-iteration-count: infinite; @keyframes kf_667_2488_rotate_0 { 0% { --rotate-transform: 0rad; } 100% { --rotate-transform: 6.283185rad; } }\"}}]}"
+      }
+    ],
+    "structuredContent": null,
+    "isError": false
+  }
+}

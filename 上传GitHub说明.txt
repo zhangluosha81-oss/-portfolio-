@@ -1,0 +1,7 @@
+这是供 GitHub 保存的源码，不是 ECS 部署包。
+先解压 ZIP，上传解压文件夹里面的文件和目录，不要把 ZIP 本身当作源码上传。
+网页上传时可分批：先上传 src、server、test、scripts、reference 和根目录文件；再上传 public。每批不要超过100个文件。
+保留目录结构，使 package.json、index.html、README.md 位于仓库根目录。
+已排除大视频、数据库、凭据、node_modules、dist 和部署压缩包。
+本地恢复视频和运行方法见 README.md。
+网站已在阿里云 ECS 运行，GitHub 只做源码备份，不需要在此时迁移到 Pages。
