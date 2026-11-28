@@ -1,0 +1,10 @@
+node_modules/
+data/
+dist/
+release/
+.npm-cache/
+*.log
+.env
+.env.*
+!.env.example
+public/assets/projects/caught-it.mp4
