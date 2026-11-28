@@ -4,7 +4,7 @@ import {stat} from 'node:fs/promises';
 import {resolve, sep, extname} from 'node:path';
 import {openStore} from './database.mjs';
 
-const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.svg':'image/svg+xml','.jpg':'image/jpeg','.webp':'image/webp','.ttf':'font/ttf','.mp4':'video/mp4'};
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.svg':'image/svg+xml','.jpg':'image/jpeg','.webp':'image/webp','.woff2':'font/woff2','.ttf':'font/ttf','.mp4':'video/mp4'};
 function json(res,status,data,headers={}){res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store',...headers});res.end(JSON.stringify(data));}
 async function body(req){let size=0;const chunks=[];for await(const chunk of req){size+=chunk.length;if(size>8192)throw Object.assign(new Error('留言内容过大。'),{status:413});chunks.push(chunk);}try{return JSON.parse(Buffer.concat(chunks).toString('utf8'));}catch{throw Object.assign(new Error('请求格式不正确。'),{status:400});}}
 function clean(value,max,label){if(typeof value!=='string')throw Object.assign(new Error(`请填写${label}。`),{status:400});const text=value.trim().normalize('NFC');if(!text||Array.from(text).length>max||/[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]/.test(text))throw Object.assign(new Error(`${label}须为1—${max}字。`),{status:400});return text;}
