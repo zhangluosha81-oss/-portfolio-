@@ -13,7 +13,7 @@ try{
   for(const m of html.matchAll(/(?:src|href)="([^"#]+)"/g)){if(m[1].includes('assets/'))urls.add(new URL(m[1],base+path).href);}
  }
  for(const url of urls){const response=await fetch(url,{method:'HEAD'});assert.equal(response.status,200,url);assert.ok(Number(response.headers.get('content-length'))>0);}
- const range=await fetch(base+'/assets/projects/caught-it.mp4',{headers:{Range:'bytes=0-1023'}});assert.equal(range.status,206);assert.equal((await range.arrayBuffer()).byteLength,1024);
+ for(const video of ['caught-it.mp4','caught-it-mobile-v2.mp4','caught-it-low-v2.mp4']){const range=await fetch(base+'/assets/projects/'+video,{headers:{Range:'bytes=0-1023'}});assert.equal(range.status,206);assert.equal(range.headers.get('content-type'),'video/mp4');assert.equal((await range.arrayBuffer()).byteLength,1024);}
  assert.equal((await fetch(base+'/data/guestbook.sqlite')).status,404);
  assert.deepEqual((await(await fetch(base+'/api/comments')).json()).comments,[]);
  console.log(`PASS: 5 production pages, ${urls.size} linked assets, real video Range, private database isolation and API.`);

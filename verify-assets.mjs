@@ -8,5 +8,6 @@ paths.push(...['img03.png','img02.png','img04.png','img07.png','img05.png','img0
 paths.push(...['about-portrait.png','about-flower.svg','about-foil.svg'].map(f=>'assets/'+f));
 const projectAssets=JSON.parse(await readFile(new URL('./reference/project-assets.json',import.meta.url),'utf8'));
 paths.push(...projectAssets.map(a=>a.path.replace(/^public\//,'')),'assets/projects/caught-it.mp4');
+paths.push('assets/projects/caught-it-mobile-v2.mp4','assets/projects/caught-it-low-v2.mp4');
 for(const p of new Set(paths)){const info=await stat(new URL(p,base));if(!info.size)throw new Error('Empty asset: '+p);}
 console.log(`PASS: ${new Set(paths).size} local resources exist and are nonempty.`);
